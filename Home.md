@@ -3,5 +3,10 @@
   
 In this wiki, we present some examples on how to use this library. 
 
+## Examples
++ [Basic TCP to HTTP tunneling](http://examples.com)
++ [Adding extra HTTP header](http://examples.com)
++ [Using encryption](http://examples.com)
+
 
  
